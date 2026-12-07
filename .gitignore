@@ -1,0 +1,88 @@
+# ──────────────────────────────────────────────
+# QR-Ashram — Monorepo .gitignore
+# ──────────────────────────────────────────────
+
+# ═══ Environment & Secrets ═══
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ═══ Node.js / Next.js ═══
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ═══ Flutter / Dart ═══
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+*.lock
+!pubspec.lock
+
+# ═══ Supabase ═══
+supabase/.temp/
+supabase/.branches/
+
+# Data Connect generated output (DO NOT EDIT — managed by Firebase tooling)
+dataconnect/.dataconnect/
+
+# ═══ Firebase ═══
+.firebase/
+.firebaserc
+firebase.json
+
+# ═══ Firebase Credentials (NEVER COMMIT) ═══
+apps/mobile/ios/Runner/GoogleService-Info.plist
+
+# ═══ Agent Skills ═══
+skills-lock.json
+.agents/
+
+# ═══ IDE ═══
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ═══ Build Outputs ═══
+dist/
+*.tgz
+coverage/
+.nyc_output/
+
+# ═══ OS ═══
+.DS_Store
+*.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ═══ Testing ═══
+coverage/
+*.lcov
+.jest/
+test-results/
+apps/web/playwright-report/
+
+# ═══ Debug ═══
+*.log
+logs/
+.vercel
+.env*.local

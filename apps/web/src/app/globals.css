@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors — Institutional Identity */
+  --color-indigo-brand: #1F2A44;
+  --color-saffron: #D6A84F;
+  --color-slate-tech: #2F3E5B;
+
+  /* Neutral Palette */
+  --color-ivory: #F7F8FA;
+  --color-charcoal: #1A1A1A;
+  --color-gray-inst: #6B7280;
+
+  /* Font families */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+}
+
+/* Base layer overrides */
+@layer base {
+  body {
+    @apply bg-ivory text-charcoal antialiased;
+  }
+
+  /* Dark mode */
+  .dark body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+@layer components {
+  .landing-shell {
+    @apply mx-auto w-full max-w-7xl px-6 md:px-10 lg:px-12;
+  }
+
+  .landing-section {
+    @apply mx-auto w-full max-w-7xl px-6 py-16 md:px-10 md:py-24 lg:px-12;
+  }
+
+  .landing-panel {
+    @apply rounded-[2rem] border border-indigo-brand/10 p-6 md:p-8;
+    box-shadow: 0 18px 70px rgba(31, 42, 68, 0.08);
+  }
+
+  .landing-card {
+    @apply rounded-[1.75rem] border border-indigo-brand/10 p-6;
+    box-shadow: 0 12px 40px rgba(31, 42, 68, 0.06);
+  }
+
+  .landing-kicker {
+    @apply inline-flex rounded-full border border-saffron/40 bg-saffron/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-saffron;
+  }
+
+  .landing-heading {
+    @apply text-3xl font-semibold tracking-[-0.03em] text-indigo-brand md:text-5xl;
+  }
+
+  .landing-copy {
+    @apply text-base leading-8 text-slate-tech md:text-lg;
+  }
+}
